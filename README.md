@@ -32,7 +32,7 @@ My rule: **deterministic logic first, LLMs only where they add real value, and s
 | Product | What I built |
 |---|---|
 | **JIWAR HUB** · schools · 🟢 live | Egyptian-Arabic **voice assistant** for parents: 44 features through 38 whitelisted tools, identity from the auth token, every write confirmed by the parent. **Learning AI** for students: handwritten-mistake detection, photo-to-flashcards, spaced repetition, pronunciation scoring in 4 languages, Quran recitation checking. 757 tests, 99% coverage. |
-| **JIWAR Marketing** | **Multi-agent** customer service on WhatsApp, Messenger, and Instagram for businesses in 10+ sectors: answers from the business's own files, books appointments, takes orders, and hands off to a human instead of guessing. Code verifies every price and date before a reply is sent. |
+| **JIWAR Marketing  · 🟢 live ** | **Multi-agent** customer service on WhatsApp, Messenger, and Instagram for businesses in 10+ sectors: answers from the business's own files, books appointments, takes orders, and hands off to a human instead of guessing. Code verifies every price and date before a reply is sent. |
 | **JIWAR Community** | Assistant for 17 user roles, **RAG** with database-level isolation (94% top-5 retrieval, 0 leaks in testing), and an on-premise ID-card reader (98% accuracy). |
 | **JIWAR SPORT** | Real-time CCTV safety with a custom-trained **YOLOv8** fire/smoke/weapon detector (mAP50 0.83), plus crowd, fall, and intrusion detection. |
 
