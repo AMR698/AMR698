@@ -38,6 +38,23 @@ My rule: **deterministic logic first, LLMs only where they add real value, and s
 
 ---
 
+### 🤝 Freelance consulting
+
+**ErgoFlow: AI-Powered Ergonomic Risk Assessment** · Technical Consultant, AI / Computer Vision · 2026
+
+Technical consultant to a university Industrial Engineering capstone team (Saudi Arabia) building a system that scores ergonomic risk for workers in a glass manufacturing plant from ordinary phone video. I reviewed their work and designed how the full system should be built; the students build and deliver the final system.
+
+- **Audit:** found that the prototype filled in simulated angle data when video processing failed, trained its ML model on labels derived from its own inputs (a meaningless ~100% accuracy), and measured trunk bend in a way that flagged correct straight-back lifting as risky.
+- **Reference pipeline:** MediaPipe 3D pose → joint angles → full REBA scoring → Random Forest checked with leave-one-worker-out and a shuffled-label leakage test → MILP task rotation (PuLP) → Simio simulation design → Streamlit dashboard. 11 unit tests, passing on two Python/PuLP versions.
+- **Guides:** a 119-page implementation guide (Arabic) and a 27-page review guide. Every code block was extracted from tested source and run end to end on real plant footage.
+- **Data protocol:** filming standards, two independent raters with weighted Cohen's κ, worker consent, and automatic face and logo blurring.
+
+`MediaPipe` `OpenCV` `scikit-learn` `PuLP (MILP)` `Simio` `Streamlit` `pytest`
+
+> Client code, data and documents are confidential.
+
+---
+
 ### 🚀 My own projects
 
 <table>
