@@ -12,7 +12,7 @@
   <a href="mailto:amrragab0434@gmail.com"><img src="https://img.shields.io/badge/Email-E3B45C?style=for-the-badge&logo=gmail&logoColor=0B1016" alt="Email" /></a>
   <a href="https://huggingface.co/11Amr"><img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" /></a>
   <a href="https://www.kaggle.com/amralqadi"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
-  <a href="https://protofilo-amr-alqadi.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-0B1016?style=for-the-badge&logo=netlify&logoColor=E3B45C" alt="Portfolio" /></a>
+  <a href="https://amr698.github.io/"><img src="https://img.shields.io/badge/Portfolio-0B1016?style=for-the-badge&logo=githubpages&logoColor=E3B45C" alt="Portfolio" /></a>
 </p>
 
 ---
@@ -25,16 +25,16 @@ My rule: **deterministic logic first, LLMs only where they add real value, and s
 
 ---
 
-### 🏭 In production · Jiwar Global Systems
+### 🏭 Live in production · Jiwar Global Systems
 
 > Company code is private. This is what I build there, not the code.
 
 | Product | What I built |
 |---|---|
-| **JIWAR HUB** · schools · 🟢 live | Egyptian-Arabic **voice assistant** for parents: 44 features through 38 whitelisted tools, identity from the auth token, every write confirmed by the parent. **Learning AI** for students: handwritten-mistake detection, photo-to-flashcards, spaced repetition, pronunciation scoring in 4 languages, Quran recitation checking. 757 tests, 99% coverage. |
-| **JIWAR Marketing  · 🟢 live ** | **Multi-agent** customer service on WhatsApp, Messenger, and Instagram for businesses in 10+ sectors: answers from the business's own files, books appointments, takes orders, and hands off to a human instead of guessing. Code verifies every price and date before a reply is sent. |
-| **JIWAR Community** | Assistant for 17 user roles, **RAG** with database-level isolation (94% top-5 retrieval, 0 leaks in testing), and an on-premise ID-card reader (98% accuracy). |
-| **JIWAR SPORT** | Real-time CCTV safety with a custom-trained **YOLOv8** fire/smoke/weapon detector (mAP50 0.83), plus crowd, fall, and intrusion detection. |
+| **JIWAR HUB** · schools | Egyptian-Arabic **voice assistant** for parents: 44 features through 38 whitelisted tools, identity from the auth token, every write confirmed by the parent. **Learning AI** for students: handwritten-mistake detection, photo-to-flashcards, spaced repetition, pronunciation scoring in 4 languages, Quran recitation checking. 757 tests, 99% coverage. |
+| **JIWAR Marketing** · marketing agencies | **30-agent** platform a marketing agency uses for clients in 10+ sectors: agents answer customers on WhatsApp, Messenger, and Instagram in Egyptian Arabic, book appointments, take orders, and handle ads, call analysis, and content. Agents suggest actions and the backend decides whether to run them. ~40K lines of code, 950+ tests. |
+| **JIWAR Community** · residential compounds | Assistant for 17 user roles, **RAG** with database-level isolation (94% top-5 retrieval, 0 leaks in testing), and an on-premise ID-card reader (98% accuracy). |
+| **JIWAR SPORT** · gyms | Real-time CCTV safety with a custom-trained **YOLOv8** fire/smoke/weapon detector (mAP50 0.83), plus crowd, fall, and intrusion detection. |
 
 ---
 
@@ -53,6 +53,7 @@ Real-time equipment monitoring from video: **YOLOv8 + ByteTrack** tracking, **op
 <td width="50%" valign="top">
 
 #### 🏥 [Medical AI Diagnostics](https://huggingface.co/11Amr)
+*Graduation project · team of 3*  
 **7 deep-learning models** behind one API (brain tumor 98.1%, eye disease 97.8%, kidney 97.5%, heart segmentation 97.3%, chest X-ray 96.9%, breast cancer 96.7%, skin cancer 96.2%), plus a **RAG chatbot** that explains each result to the patient in Arabic and English.
 
 `TensorFlow` `EfficientNet` `U-Net` `LangChain` `ChromaDB` `FastAPI`
@@ -101,7 +102,7 @@ RAG-based static analyzer for **8 languages**: retrieves OWASP patterns from Chr
 
 - 🥇 **1st place, 3 weeks in a row** · 30-Day AI & Analytics Sprint, Instant Software Solutions
 - 👨‍🏫 Teaching AI automation to school students · Future Gate National Schools
-- 🎓 B.Sc. Computer Science · October 6 University (2026)
+- 🎓 B.Sc. Computer Science · October Higher Institute for Computer Science (CSI), 2026
 
 ---
 
